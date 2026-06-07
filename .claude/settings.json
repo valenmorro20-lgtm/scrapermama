@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"c:\\\\Users\\\\santi\\\\Downloads\\\\Antigravity\\\\test 1\\\\SCRAPER MAMA\"; \\(Get-Content scraper.js -TotalCount 5\\); Write-Host \"---LAST 5 LINES---\"; Get-Content scraper.js | Select-Object -Last 5)",
+      "PowerShell(Remove-Item \"c:\\\\Users\\\\santi\\\\Downloads\\\\Antigravity\\\\test 1\\\\SCRAPER MAMA\\\\SCRAPER\" -Confirm:$false)"
+    ]
+  }
+}
